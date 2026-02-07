@@ -8,7 +8,10 @@ const config: Config = {
   ],
   theme: {
     extend: {},
+    fontFamily: {
+      sans: ['Satoshi', 'sans-serif'],
+    }
   },
-  plugins: [],
+  plugins: []
 };
 export default config;
