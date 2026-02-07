@@ -19,17 +19,22 @@ function SingleChoiceQuestion({
   const current = typeof value === "string" ? value : undefined;
   return (
     <fieldset className="space-y-3">
-      <legend className="text-lg font-medium text-neutral-900 sr-only">
+      <legend className="text-lg font-medium text-neutral-100 sr-only">
         {step.question}
       </legend>
-      <p className="text-lg font-medium text-neutral-900" aria-hidden>
+      <p className="text-xl font-medium text-neutral-100" aria-hidden>
         {step.question}
       </p>
+      {step.description && (
+        <p className="text-sm text-neutral-500 italic" aria-hidden>
+          {step.description}
+        </p>
+      )}
       <div className="flex flex-col gap-2" role="radiogroup" aria-label={step.question}>
         {step.options.map((opt) => (
           <label
             key={opt.value}
-            className="flex items-center gap-3 p-3 rounded-lg border border-neutral-200 bg-white cursor-pointer hover:bg-neutral-50 min-h-[44px] touch-manipulation"
+            className="flex items-center gap-3 p-3 rounded-lg border border-neutral-900 bg-neutral-900 cursor-pointer hover:bg-neutral-700 min-h-[44px] touch-manipulation"
           >
             <input
               type="radio"
@@ -37,10 +42,10 @@ function SingleChoiceQuestion({
               value={opt.value}
               checked={current === opt.value}
               onChange={() => onChange(opt.value)}
-              className="w-4 h-4 text-neutral-700"
+              className="w-4 h-4 accent-teal-500"
               autoFocus={autoFocus}
             />
-            <span className="text-neutral-800">{opt.label}</span>
+            <span className="text-neutral-200">{opt.label}</span>
           </label>
         ))}
       </div>
@@ -57,16 +62,19 @@ function TextQuestion({
   const v = typeof value === "string" ? value : "";
   return (
     <div className="space-y-2">
-      <label htmlFor={step.id} className="block text-lg font-medium text-neutral-900">
+      <label htmlFor={step.id} className="block text-2xl font-medium text-neutral-100">
         {step.question}
       </label>
+      {step.description && (
+        <p className="text-base text-neutral-500 italic">{step.description}</p>
+      )}
       <input
         id={step.id}
         type="text"
         value={v}
         onChange={(e) => onChange(e.target.value)}
         placeholder={step.placeholder}
-        className="w-full px-3 py-3 rounded-lg border border-neutral-200 bg-white text-neutral-900 placeholder-neutral-400 min-h-[44px]"
+        className="w-full px-3 py-3 rounded-lg border border-neutral-600 bg-neutral-800 text-neutral-100 placeholder-neutral-500 min-h-[44px]"
         autoFocus={autoFocus}
         autoComplete="off"
       />
@@ -83,16 +91,19 @@ function TextareaQuestion({
   const v = typeof value === "string" ? value : "";
   return (
     <div className="space-y-2">
-      <label htmlFor={step.id} className="block text-lg font-medium text-neutral-900">
+      <label htmlFor={step.id} className="block text-2xl font-medium text-neutral-100 mt-[32px] mb-[8px]">
         {step.question}
       </label>
+      {step.description && (
+        <p className="text-base text-neutral-500 italic">{step.description}</p>
+      )}
       <textarea
         id={step.id}
         value={v}
         onChange={(e) => onChange(e.target.value)}
         placeholder={step.placeholder}
         rows={4}
-        className="w-full px-3 py-3 rounded-lg border border-neutral-200 bg-white text-neutral-900 placeholder-neutral-400 resize-y min-h-[44px]"
+        className="w-full px-3 py-3 rounded-lg border border-neutral-900 bg-neutral-900 text-neutral-100 placeholder-neutral-500 resize-y min-h-[44px]"
         autoFocus={autoFocus}
       />
     </div>
