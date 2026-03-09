@@ -85,7 +85,7 @@ const fixedSteps: Step[] = [
   {
     id: "s1_1",
     type: "textarea",
-    question: "What problem does [Company] solve?",
+    question: "What problem does your company solve?",
     label: "1.1",
     description: "Keep this to 2-3 sentences. Be specific.",
     sectionTitle: SECTION_1,
@@ -165,7 +165,7 @@ const fixedSteps: Step[] = [
   {
     id: "s3_1",
     type: "textarea",
-    question: "What words do you WANT people to use when describing [Company]?",
+    question: "What words do you WANT people to use when describing your company?",
     label: "3.1",
     description: "List 5-7 adjectives or short phrases",
     sectionTitle: SECTION_3,
@@ -181,7 +181,7 @@ const fixedSteps: Step[] = [
   {
     id: "s3_3",
     type: "textarea",
-    question: "If [Company] was a person at a dinner party, who would they be?",
+    question: "If your company was a person at a dinner party, who would they be?",
     label: "3.3",
     description: "Get specific: profession, personality, how they interact",
     sectionTitle: SECTION_3,
@@ -199,7 +199,7 @@ const fixedSteps: Step[] = [
     type: "textarea",
     question: "What climate/category conventions do you want to avoid?",
     label: "3.5",
-    description: "What does \"every other [category] company\" do that you don't want to do?",
+    description: "What does \"every other company in your category\" do that you don't want to do?",
     sectionTitle: SECTION_3,
   },
   {
@@ -303,7 +303,7 @@ const fixedSteps: Step[] = [
     type: "textarea",
     question: "What constraints should we know about?",
     label: "6.3",
-    description: "Budget, timeline, sacred cows, technical limitations",
+    description: "Budget, timeline, non negotiables, technical limitations",
     sectionTitle: SECTION_6,
   },
   {
@@ -391,7 +391,7 @@ const stageBranches: BranchMap = {
     { id: "stage_early_3", type: "textarea", question: "What's the biggest bottleneck to growth right now?", label: "Early 3", sectionTitle: STAGE_SECTION },
   ],
   growing_fast: [
-    { id: "stage_grow_1", type: "textarea", question: "How has your ICP evolved as you've grown?", label: "Growing 1", sectionTitle: STAGE_SECTION },
+    { id: "stage_grow_1", type: "textarea", question: "How has your ideal customer profile evolved as you've grown?", label: "Growing 1", sectionTitle: STAGE_SECTION },
     { id: "stage_grow_2", type: "textarea", question: "Where is brand inconsistency causing friction?", label: "Growing 2", sectionTitle: STAGE_SECTION },
     { id: "stage_grow_3", type: "textarea", question: "What worked at 10 customers that doesn't work at 50+?", label: "Growing 3", sectionTitle: STAGE_SECTION },
     { id: "stage_grow_4", type: "textarea", question: "How do different customer segments perceive you?", label: "Growing 4", sectionTitle: STAGE_SECTION },
